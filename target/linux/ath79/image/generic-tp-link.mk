@@ -773,19 +773,18 @@ endef
 TARGET_DEVICES += tplink_tl-wr2543-v1
 
 define Device/tplink_tl-wr710n-v1
-  $(Device/tplink-8mlzma)
+  $(Device/tplink-16mlzma)
   SOC := ar9331
   DEVICE_MODEL := TL-WR710N
   DEVICE_VARIANT := v1
   DEVICE_PACKAGES := kmod-usb-chipidea2 kmod-usb-ledtrig-usbport
   TPLINK_HWID := 0x07100001
   SUPPORTED_DEVICES += tl-wr710n
-  DEFAULT := n
 endef
 TARGET_DEVICES += tplink_tl-wr710n-v1
 
 define Device/tplink_tl-wr710n-v2.1
-  $(Device/tplink-8mlzma)
+  $(Device/tplink-16mlzma)
   SOC := ar9331
   DEVICE_MODEL := TL-WR710N
   DEVICE_VARIANT := v2.1
@@ -793,9 +792,18 @@ define Device/tplink_tl-wr710n-v2.1
   TPLINK_HWID := 0x07100002
   TPLINK_HWREV := 0x2
   SUPPORTED_DEVICES += tl-wr710n
-  DEFAULT := n
 endef
 TARGET_DEVICES += tplink_tl-wr710n-v2.1
+
+define Device/tplink_tl-wr703n
+  $(Device/tplink-16mlzma)
+  SOC := ar9331
+  DEVICE_MODEL := TL-WR703N
+  DEVICE_PACKAGES := kmod-usb-chipidea2 kmod-usb-ledtrig-usbport
+  TPLINK_HWID := 0x07030101
+  SUPPORTED_DEVICES += tl-wr703n
+endef
+TARGET_DEVICES += tplink_tl-wr703n
 
 define Device/tplink_tl-wr810n-v1
   $(Device/tplink-8mlzma)
